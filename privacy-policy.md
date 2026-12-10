@@ -4,9 +4,9 @@ title: StarFrame Privacy Policy
 
 # Privacy Policy
 
-**Effective date:** 11 December 2026
+**Effective date:** 11 December 2026 (updated: internet access for Google Play purchases)
 
-This policy explains how the StarFrame Android app ("StarFrame", "the app", "we") handles your information. In short: **StarFrame works offline, has no accounts, and does not collect, upload or sell your data.**
+This policy explains how the StarFrame Android app ("StarFrame", "the app", "we") handles your information. In short: **making posts works offline, StarFrame has no accounts, and your reviews and branding never leave your phone. We do not collect, upload or sell your data.**
 
 ## 1. Information you enter
 
@@ -32,7 +32,7 @@ When you add a logo, Android's photo picker gives StarFrame access to **only the
 
 ## 4. Purchases (StarFrame Premium)
 
-StarFrame offers an optional one-time purchase that unlocks premium designs. Payment is handled entirely by **Google Play**. We never see or store your card, UPI or other payment details. The app asks the Google Play Store app on your phone whether you own the purchase, and stores a simple "unlocked" flag on your device.
+StarFrame offers an optional one-time purchase that unlocks premium designs. Payment is handled entirely by **Google Play**. We never see or store your card, UPI or other payment details. The app asks Google Play whether you own the purchase (this needs an internet connection), and stores a simple "unlocked" flag on your device. The Google Play Billing library may send basic technical information about the purchase flow to Google, as described in Google's policies below.
 
 Google's handling of your payment data is covered by the [Google Privacy Policy](https://policies.google.com/privacy) and the [Google Play Terms of Service](https://play.google.com/about/play-terms/).
 
@@ -46,8 +46,9 @@ The current version of StarFrame shows **no ads** and contains no advertising or
 |---|---|
 | Storage (Android 8 and 9 only) | To save your post into the Pictures folder. Android 10 and later need no permission for this. |
 | Google Play Billing | To offer and verify the optional Premium purchase through the Play Store. |
+| Internet and network state | Used only so Google Play can complete or restore the Premium purchase, and to tell you when you are offline. Your reviews, posts, brand details and logo are never sent over the internet by the app. |
 
-StarFrame does **not** request internet access, location, contacts, camera, microphone or phone permissions.
+StarFrame does **not** request location, contacts, camera, microphone or phone permissions.
 
 ## 7. Analytics, tracking and data sharing
 
