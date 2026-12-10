@@ -1,12 +1,12 @@
 ---
-title: StarFrame Privacy Policy
+title: Phantom Pack Privacy Policy
 ---
 
 # Privacy Policy
 
 **Effective date:** 11 December 2026
 
-This policy explains how the StarFrame Android app ("StarFrame", "the app", "we") handles your information. In short: **StarFrame works offline, has no accounts, and does not collect, upload or sell your data.**
+This policy explains how the Phantom Pack Android app ("Phantom Pack", "the app", "we") handles your information. In short: **Phantom Pack works offline, has no accounts, and does not collect, upload or sell your data.**
 
 ## 1. Information you enter
 
@@ -22,23 +22,23 @@ You are responsible for making sure you have permission to post any review and c
 
 ## 2. Images you save or share
 
-- **Save** writes the finished image to your phone's photo gallery (Pictures/StarFrame).
+- **Save** writes the finished image to your phone's photo gallery (Pictures/PhantomPack).
 - **Share** opens Android's share sheet. The image, and a caption if you add one, go only to the app you choose (for example WhatsApp or Instagram). That app's own privacy policy then applies.
-- When you add a caption, StarFrame copies it to your clipboard so you can paste it.
+- When you add a caption, Phantom Pack copies it to your clipboard so you can paste it.
 
 ## 3. Logo and photos
 
-When you add a logo, Android's photo picker gives StarFrame access to **only the single image you choose**. The app keeps a resized copy in its private storage and has no access to your other photos.
+When you add a logo, Android's photo picker gives Phantom Pack access to **only the single image you choose**. The app keeps a resized copy in its private storage and has no access to your other photos.
 
-## 4. Purchases (StarFrame Premium)
+## 4. Purchases (Phantom Pack Premium)
 
-StarFrame offers an optional one-time purchase that unlocks premium designs. Payment is handled entirely by **Google Play**. We never see or store your card, UPI or other payment details. The app asks the Google Play Store app on your phone whether you own the purchase, and stores a simple "unlocked" flag on your device.
+Phantom Pack offers an optional one-time purchase that unlocks premium designs. Payment is handled entirely by **Google Play**. We never see or store your card, UPI or other payment details. The app asks the Google Play Store app on your phone whether you own the purchase, and stores a simple "unlocked" flag on your device.
 
 Google's handling of your payment data is covered by the [Google Privacy Policy](https://policies.google.com/privacy) and the [Google Play Terms of Service](https://play.google.com/about/play-terms/).
 
 ## 5. Advertising
 
-The current version of StarFrame shows **no ads** and contains no advertising or analytics SDKs. If a future version adds ads (for example through Google AdMob), we will update this policy **before** that version is released and describe what information the ad provider may collect.
+The current version of Phantom Pack shows **no ads** and contains no advertising or analytics SDKs. If a future version adds ads (for example through Google AdMob), we will update this policy **before** that version is released and describe what information the ad provider may collect.
 
 ## 6. Permissions
 
@@ -47,22 +47,22 @@ The current version of StarFrame shows **no ads** and contains no advertising or
 | Storage (Android 8 and 9 only) | To save your post into the Pictures folder. Android 10 and later need no permission for this. |
 | Google Play Billing | To offer and verify the optional Premium purchase through the Play Store. |
 
-StarFrame does **not** request internet access, location, contacts, camera, microphone or phone permissions.
+Phantom Pack does **not** request internet access, location, contacts, camera, microphone or phone permissions.
 
 ## 7. Analytics, tracking and data sharing
 
-StarFrame has no analytics, crash reporting, tracking or advertising identifiers. We do not share, sell or transfer any personal information, because the app never collects it.
+Phantom Pack has no analytics, crash reporting, tracking or advertising identifiers. We do not share, sell or transfer any personal information, because the app never collects it.
 
 ## 8. Deleting your data
 
 - Delete individual posts in **My posts**, and clear your Brand Kit from the **Brand Kit** screen.
-- To remove everything, clear StarFrame's storage in Android Settings, or uninstall the app.
+- To remove everything, clear Phantom Pack's storage in Android Settings, or uninstall the app.
 
-Images you saved to your gallery or shared with other apps are not removed by uninstalling StarFrame. Delete them from those places directly.
+Images you saved to your gallery or shared with other apps are not removed by uninstalling Phantom Pack. Delete them from those places directly.
 
 ## 9. Children
 
-StarFrame is a tool for businesses and is not directed at children under 13. We do not knowingly collect information from children.
+Phantom Pack is a tool for businesses and is not directed at children under 13. We do not knowingly collect information from children.
 
 ## 10. Changes to this policy
 

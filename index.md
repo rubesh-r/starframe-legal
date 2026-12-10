@@ -1,10 +1,10 @@
 ---
-title: StarFrame
+title: Phantom Pack
 ---
 
-# StarFrame
+# Phantom Pack
 
-StarFrame turns your happy customers' reviews into beautiful posts for Instagram, WhatsApp and Facebook. It works offline, and your reviews stay on your phone.
+Phantom Pack turns your happy customers' reviews into beautiful posts for Instagram, WhatsApp and Facebook. It works offline, and your reviews stay on your phone.
 
 - [Privacy Policy](privacy-policy.html)
 - [Terms of Use](terms.html)
