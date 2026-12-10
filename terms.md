@@ -15,6 +15,6 @@ By using the StarFrame Android app you agree to these terms.
 5. **No warranty.** The app is provided "as is", without warranties of any kind. To the extent allowed by law, we are not liable for any loss arising from using the app.
 6. **Changes.** We may update these terms. Continued use after an update means you accept the new terms.
 
-Contact: **rrubesh739719067@gmail.com**
+Contact: **rrubesh69@gmail.com**
 
 See also the [Privacy Policy](privacy-policy.html).

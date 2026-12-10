@@ -70,4 +70,4 @@ If this policy changes, we will update this page and the effective date above. I
 
 ## 11. Contact
 
-Questions or requests about privacy: **rrubesh739719067@gmail.com**
+Questions or requests about privacy: **rrubesh69@gmail.com**

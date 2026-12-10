@@ -9,4 +9,4 @@ StarFrame turns your happy customers' reviews into beautiful posts for Instagram
 - [Privacy Policy](privacy-policy.html)
 - [Terms of Use](terms.html)
 
-Questions? Email **rrubesh739719067@gmail.com**
+Questions? Email **rrubesh69@gmail.com**
